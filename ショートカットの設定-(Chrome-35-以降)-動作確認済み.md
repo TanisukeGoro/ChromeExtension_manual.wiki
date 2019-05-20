@@ -1,5 +1,4 @@
-# Chrome Extensionに関する備忘録
-# ショートカットの設定 (Chrome 35 以降) 動作確認済み
+# 概要
 コマンドAPIを用いることで、特定のコマンドを定義してショートカットを作成することができる. 
 ショートカットの設定に関する概要は以下の通り. 
 
@@ -24,7 +23,7 @@
 `MediaNextTrack`, `MediaPlayPause`, `MediaPrevTrack`, `MediaStop`
 
 ## `manifest.json`の書き方
-```json
+```javascript
 {
   "name": "My extension", // 拡張機能名
     ...  // 中略
