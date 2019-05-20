@@ -73,6 +73,7 @@ chrome.commands.onCommand.addListener(function(command) {
 `manifest.json`での設定は上記の`maniefst.jsonの書き方`を参照すること。  
 ここで注意点が1つある  
 - デフォルトで設定可能なキーは`Ctrl+shift+[0~9]`のみ
+
 これは他のアプリケーションとの競合を抑えるためである。
 
 その他のキーを`グローバル`で利用したい場合は、`chrome://extensions/shortcuts`にアクセスし、ユーザー自身が変更しなければならない。  
@@ -82,6 +83,7 @@ chrome.commands.onCommand.addListener(function(command) {
 コマンド名は自由に設定できるが、拡張機能にはそれぞれ予約されたコマンド名がある.  
 -  `_execute_browser_action`
 -  `_execute_page_action`
+
 これらは新たにコマンドとして定義することはできない。  
 ポップアップを開いたときにイベントを捕捉したい場合は、popupのjs内で`onDomReady`を用いるとよろし。  
 
