@@ -1,1 +1,7 @@
-Welcome to the ChromeExtension_manual wiki!
+# Chrome Extensionに関する知見および備忘録
+Google Chrome拡張機能を自作する上で得られた知見をここに体系的にまとめる。
+
+
+
+### 注意点
+動作確認済みのChromeは`ver : 70.~`以降でありそれ以前のバージョンについては関知しない
